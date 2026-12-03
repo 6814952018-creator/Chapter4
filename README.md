@@ -17,6 +17,7 @@ docker compose up --build
 ![alt text](image.png)
 
 ```
+![alt text](<Screenshot 2026-12-03 100100.png>)
 เปิด http://localhost:8080 จะเห็นสถานะ Online (สีเขียว) / Offline (สีแดง) ของแต่ละเซิร์ฟเวอร์ใน `config/servers.json`
 แก้ไฟล์ servers.json แล้ว `docker compose restart backend` เพื่อทดสอบ
 
